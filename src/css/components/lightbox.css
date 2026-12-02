@@ -1,3 +1,23 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+dialog#lightbox::backdrop {
+  background-color: rgb(0 0 0 / 0.8);
+}
+
+#lightbox img {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
+}
