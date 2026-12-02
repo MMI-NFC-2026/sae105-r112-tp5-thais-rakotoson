@@ -12,8 +12,25 @@ img[data-full-img] {
   background: none;
 }
 
+#lightbox[open] {
+  animation: zoom 600ms;
+}
+
+@keyframes zoom {
+  from {
+    transform: scale(0.1);
+  }
+}
+
 dialog#lightbox::backdrop {
   background-color: rgb(0 0 0 / 0.8);
+  animation: fondu 3s;
+}
+
+@keyframes fondu {
+  from {
+    opacity: 0;
+  }
 }
 
 #lightbox img {
